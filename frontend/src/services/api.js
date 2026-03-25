@@ -2,7 +2,7 @@ import axios from 'axios';
 
 /** Handles all communication between frontend & backend */
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL:  import.meta.env.VITE_API_URL || 'https://to-do-app-backend-ptau.onrender.com/api',
   headers: {
     'Content-Type': 'application/json',
   },
