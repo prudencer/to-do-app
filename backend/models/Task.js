@@ -1,6 +1,7 @@
 /** Create Task model/schema */
 const mongoose = require('mongoose');
 
+//describes the model of the task object
 const taskSchema = new mongoose.Schema(
   {
     text: {
