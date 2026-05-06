@@ -6,7 +6,7 @@ It provides a responsive user interface for authentication and task management.
 
 ---
 
-## 🚀 Features
+## Features
 
 - User registration and login
 - JWT authentication integration
@@ -30,3 +30,10 @@ It provides a responsive user interface for authentication and task management.
    ```bash
    http://localhost:5173
    ```
+---
+
+## Demo
+
+The app is live on render here: (register, or use email: demo@gmail.com & password: demo)
+
+[TO-DO-APP Live](https://to-do-app-6p08.onrender.com)

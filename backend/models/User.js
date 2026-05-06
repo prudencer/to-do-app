@@ -1,6 +1,7 @@
 /** Create User model/schema */
 const mongoose = require('mongoose');
 
+//makes the model of the User object
 const userSchema = new mongoose.Schema(
   {
     username: {

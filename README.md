@@ -58,3 +58,9 @@ This is a full-stack React To-Do List application. It provides user authenticati
 - App runs on: 
    ```bash
    http://localhost:5173
+
+## Demo
+
+The app is live on render here: (register, or use email: demo@gmail.com & password: demo)
+
+[TO-DO-APP Live](https://to-do-app-6p08.onrender.com)
