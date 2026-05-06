@@ -1,7 +1,6 @@
 # To-Do App Backend
 
-This is a full-stack React To-Do List application. It provides user authentication and secure task management using Node.js, Express, MongoDB Atlas, JWT, and bcrypt. A user will register
-and log into the application. The user can add/edit/remove and read tasks. It deploys MongoDB Atlas. 
+This is a full-stack React To-Do List application. It provides user authentication and secure task management using Node.js, Express, MongoDB Atlas, JWT, and bcrypt. A user will register and log into the application. The user can add/edit/remove and read tasks. The database is deployed on MongoDB Atlas on the cloud. 
 
 ## Features
 
@@ -31,11 +30,13 @@ and log into the application. The user can add/edit/remove and read tasks. It de
 ## How to use
 
 1. Clone the repo
-2. Install dependencies:
+2. There are two folders, backend & frontend.
+3. In the backend folder: 
+
+- Install dependencies:
    ```bash
    npm install
    ```
-3. In the backend folder: 
 - Run application (dev)
    ```bash
    npm run dev
